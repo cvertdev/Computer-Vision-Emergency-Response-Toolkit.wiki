@@ -20,7 +20,6 @@ This function will output the following in this order:
 * An image (matrix) containing the raw pixel scores
 * The time taken to analyze the image
 * The stats of the analysis, which is a percentage of pixel scores that meet the anomaly threshold
-* Either 'D' or 'O' for detected or other respectively
 
 ## Imports
 The function imports the following python libraries
