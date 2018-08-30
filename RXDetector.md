@@ -7,7 +7,7 @@ This program defines the function ```RXD(image_file, Params)``` which implements
 ## Input
 The function `RXD(image_file, Params)` takes in ```image_file``` and ```Params```.
 
-```image_file``` is the path to the image to be analyzed.
+```image_file``` is the path to the image to be analyzed, or an OpenCV Mat object (Numpy matrix). Python OpenCV uses a Numpy matrix to store images.
 
 ```Params``` contains the parameters from the ```parameters.ini``` file that are used by the RX detection algorithm. These are as follows:
 * RxChiThreshold
