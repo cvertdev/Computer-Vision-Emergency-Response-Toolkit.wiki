@@ -32,7 +32,6 @@ This function will output the following in this order:
 * A heatmap of the image with the anomalies drawn on it
 * The time taken to analyze the image
 * The stats of the analysis, which is a percentage of anomalous pixels
-* Either 'D' or 'O' for debris or other respectively
 
 ## Imports
 The function imports the following python libraries
