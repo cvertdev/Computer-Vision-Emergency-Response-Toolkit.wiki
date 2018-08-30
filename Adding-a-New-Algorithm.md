@@ -2,7 +2,7 @@
 This page will help walk you through adding your own algorithm to the CVER Toolkit.
 This page assumes you are in the installation directory ```\AppData\Roaming\Computer Vision Emergency Response Toolkit```.
 All references to folders will be relative to this directory.  
-All algorithms should be defined as a function in its own Python script file.  
+All algorithms should be defined as a function in their own Python script file.  
 
 Here is an example:  
 
