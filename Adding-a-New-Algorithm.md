@@ -12,7 +12,7 @@ Here is an example:
 
 
 ## Language Used for Algorithms
-Python 3.6.4 was used for implementing the algorithms. Using Python allowed for an easy way of adding new algorithms, given the massive collection of scientific libraries already developed in Python.  
+Python 3.6.4 was used for implementing the algorithms. Using Python allowed for an easy way of adding new algorithms, thanks to the massive collection of scientific libraries already developed in Python.  
 
 ## Importing New Python Packages
 We use a batch script file to check for and install all of the required Python packages used by the software.
