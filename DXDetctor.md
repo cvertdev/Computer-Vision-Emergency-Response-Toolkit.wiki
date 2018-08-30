@@ -8,7 +8,7 @@ There are two parts to this algorithm: an edge detector and a corner detector. I
 ## Input
 The function `DebrisDetect(img_path, Params)` takes in ```img_path``` and ```Params```.
 
-```img_path``` is the path to the image to be analyzed, or an OpenCV Mat object (Numpy matrix). Python OpenCV uses a Numpy matrix to store images.
+```img_path``` is the path to the image to be analyzed, or an OpenCV image object (Numpy matrix). Python OpenCV uses a Numpy matrix to store images.
 
 ```Params``` contains the parameters from the ```parameters.ini``` file that are pertinent to the debris detection algorithm. These are as follows:
 * LineGaussianIter
